@@ -1,0 +1,6 @@
+@OrgChartPro.API_HostAddress = http://localhost:5037
+
+GET {{OrgChartPro.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
